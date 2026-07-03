@@ -1,0 +1,360 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Amazon Ember", "Amazon Arabic Ember", Arial, sans-serif;
+}
+
+body {
+    background-color: #00050d;
+}
+
+nav {
+    background-color: #00050d;
+    display: flex;
+
+    gap: 8vw;
+    height: 64px;
+    position: fixed;
+    z-index: 12;
+    width: 100%;
+    
+}
+
+
+.nav-first ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.imp-line {
+    color: #a0a0a0;
+    size: 5px;
+}
+
+.subscription {
+    margin-bottom: 2px;
+}
+
+.nav-main {
+    margin-left: 12vw;
+    display: flex;
+    color: white;
+    gap: 26px;
+    list-style: none;
+    margin-top: 17px;
+    font-family: "Amazon Ember", "Amazon Arabic Ember", Arial, sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.nav-first a p {
+    font-size: 18px;
+    color: #FFFFFF;
+    margin-top: -16px;
+    margin-right: 578px;
+    position: relative;
+    top: 37px;
+    width: 85px;
+    left: 44px;
+    text-decoration: none;
+}
+.store {
+    position: relative;
+    bottom: 7px;
+    left: 2px;
+}
+
+.storee {
+    position: relative;
+    bottom: 5px;
+    left: 4px;
+}
+
+.search {
+    position: relative;
+    bottom: -20px;
+    left: 7px;
+
+}
+
+.search:hover {
+    border-color: white;
+    border: solid 3px white;
+    cursor: pointer;
+    border-radius: 15px;
+    background-size: 25px;
+    background-color: #ffffff;
+    color: black;
+
+}
+
+.hoversvg:hover {
+    fill: #000;
+}
+
+.apps:hover {
+    border-color: white;
+    border: solid 3px white;
+    cursor: pointer;
+    border-radius: 15px;
+    background-size: 25px;
+    background-color: #ffffff;
+    color: black;
+
+}
+
+.select-nav:hover {
+    border-color: white;
+    border: solid 3px white;
+    cursor: pointer;
+    border-radius: 60px;
+    background-size: 10px;
+    background-color: #ffffff;
+    color: black;
+
+}
+
+.button-top {
+    padding: 1px 16px;
+    margin-top: 15px;
+    border-radius: 11px;
+    background-color: rgb(21, 122, 205);
+    font-size: 15px;
+    color: rgb(255, 255, 255);
+    border-style: hidden;
+    font-weight: 600;
+    position: relative;
+    bottom: 5px;
+    cursor: pointer;
+}
+
+.button-top:hover {
+    background-color: #1A98FF;
+    transition: 0.4s;
+    box-shadow: 1px 1px 10px #1A98FF;
+}
+
+.apps {
+    margin-top: 18px;
+}
+
+.prime-navigation-logo {
+    width: 85px;
+    height: 15.59px;
+    position: absolute;
+    top: 21px;
+    left: 3.1vw;
+}
+
+
+.select-nav {
+    width: 43.03px;
+    height: 60px;
+    background-color: #00050d;
+    color: white;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.signup-profile {
+    width: 33px;
+    height: 33px;
+    position: relative;
+    top: 15px;
+}
+
+.signup-profile:hover {
+    border: solid 5px white;
+    border-radius: 20px;
+}
+
+.nav-second {
+    display: flex;
+    gap: 22px;
+}
+
+.background-element1 {
+    width: 100%;
+    height: 675px;
+    z-index: 10;
+}
+
+/* Section-1 */
+
+.section-1 {
+    max-width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.rightintro {
+    max-width: 50%;
+}
+
+.rightintro img {
+    max-width: 114%;
+    margin-top: 52px;
+}
+
+.leftintro {
+    display: flex;
+    flex-direction: column;
+    gap: 29px;
+    max-width: 50%;
+    color: #ffffff;
+    padding-top: 100px;
+    background-color: black;
+    padding-left: 50px;
+    padding-right: 50px;
+    box-shadow: -20px -1px 82px 88px black;
+}
+
+.leftintro h1 {
+    font-size: 50px;
+    line-height: 56px;
+    font-weight: 700;
+}
+
+.leftintro button {
+    background-color: #FFFFFF;
+    padding: 21.5px 15px;
+    border-radius: 10px;
+    border-style: hidden;
+    width: 300px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.leftintro button:hover {
+    transition: 0.2s;
+
+}
+
+.leftintro span {
+    display: block;
+    width: 40px;
+    height: 2px;
+    background-color: #FFFFFF;
+}
+
+.or {
+    width: 290px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.or span {
+    margin: 11px auto;
+    width: 42%;
+    border-bottom: 1px solid currentColor;
+    float: left;
+}
+
+.mainor {
+    font-size: 14px;
+    line-height: 20px;
+    color: white;
+    z-index: 50;
+}
+
+.introp {
+    font-size: 20px;
+    line-height: 28px;
+}
+
+/* Section-2 */
+
+.section-2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-top: 124px;
+}
+
+.textarea-1 {
+    color: white;
+    margin-left: 44px;
+}
+
+.middle-h {
+    font-size: 50px;
+    line-height: 56px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.middle-p {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 400;
+}
+
+.grids {
+    width: 190.5px;
+    height: 131.44px;
+    border-radius: 15px;
+    margin: 4px;
+    border-style: none;
+}
+
+.grids:hover{
+    box-shadow: 0px 1px 6px 4px rgba(170, 170, 170, 0.534);
+}
+
+.textarea-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+
+/* Footer started */
+
+footer {
+    background-color: #222222;
+}
+
+.footergrid {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    color: white;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 15px;
+    margin-top: 60px;
+}
+
+.footlogo{
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.linksfoot ul {
+    display: flex;
+    flex-direction: row;
+    gap: 11px;
+    list-style: none;
+}
+
+.linksfoot ul li a {
+    color: #3E95F3;
+    text-decoration: none;
+}
+
+.copyrightfoot span {
+    color: #8197a4;
+    letter-spacing: -0.5px;
+}
